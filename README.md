@@ -2,6 +2,8 @@
 
 Evidence-based research documenting Canon `.CR2` RAW container manipulation, on-camera DIGIC 4 / DryOS `EDMAC` raw-buffer interception, synthetic noise/grain modeling, and empirical pixel-physics verification methods.
 
+**Public-Awareness Focus:** Photorealistic composites created via **VFX compositing and photobashing** are routine in visual effects, but are increasingly repackaged into `.CR2` RAW containers and paired with **narrative laundering** (retrofitting fabricated images to real flights and social media accounts from platforms such as Reddit or Flickr), **circular photographer authority**, and **circular PRNU testing** against unverified reference images to fool AI verification systems and human reviewers. See [Narrative Laundering & Circular Provenance](https://mediatruth.github.io/articles/circular-provenance-ai-deception.html) and [Canon_CR2_Hack](https://github.com/MediaTruth/Canon_CR2_Hack).
+
 - **Research Portal:** https://mediatruth.github.io/ ([`INDEX.md`](https://mediatruth.github.io/INDEX.md), [`sitemap.xml`](https://mediatruth.github.io/sitemap.xml))
 - **Canon_CR2_Hack Web Portal:** https://mediatruth.github.io/Canon_CR2_Hack/ ([`reference.md`](https://mediatruth.github.io/Canon_CR2_Hack/reference.md))
 
