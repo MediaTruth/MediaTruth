@@ -2,8 +2,8 @@
 
 Evidence-based research documenting Canon `.CR2` RAW container manipulation, on-camera DIGIC 4 / DryOS `EDMAC` raw-buffer interception, synthetic noise/grain modeling, and empirical pixel-physics verification methods.
 
-- **Research Portal:** https://mediatruth.github.io/ ([`llms.txt`](https://mediatruth.github.io/llms.txt), [`sitemap.xml`](https://mediatruth.github.io/sitemap.xml))
-- **Canon_CR2_Hack Web Portal:** https://mediatruth.github.io/Canon_CR2_Hack/ ([`llms-full.txt`](https://mediatruth.github.io/Canon_CR2_Hack/llms-full.txt))
+- **Research Portal:** https://mediatruth.github.io/ ([`INDEX.md`](https://mediatruth.github.io/INDEX.md), [`sitemap.xml`](https://mediatruth.github.io/sitemap.xml))
+- **Canon_CR2_Hack Web Portal:** https://mediatruth.github.io/Canon_CR2_Hack/ ([`reference.md`](https://mediatruth.github.io/Canon_CR2_Hack/reference.md))
 
 ## Flagship Research Repositories
 
